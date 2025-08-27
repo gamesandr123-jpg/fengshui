@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feng Shui Course | Harmonize Your Home & Life</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        /* Base Styles */
+        body {
+            margin: 0;
+            font-family: 'Open Sans', sans-serif; /* Using a more modern font */
+            line-height: 1.6;
+            background-color: #f8f8f8;
+            color: #333;
+            direction: ltr; /* Left-to-right text direction for English */
+        }
+
+        /* Header Navigation (Optional, can be removed for a pure landing page) */
+        .header-nav {
+            position: absolute;
+            top: 30px; /* Slightly lower for better visual balance */
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            z-index: 20;
+        }
+
+        .header-nav ul {
+            list-style: none;
+            display: flex;
+            gap: 50px; /* Increased gap for elegance */
+            margin: 0;
+            padding: 0;
+        }
+
+        .header-nav ul li a {
+            color: #fff;
+            text-decoration: none;
+            font-weight: 600; /* Slightly bolder */
+            font-size: 1.15rem; /* Slightly larger */
+            transition: color 0.3s ease;
+        }
+
+        .header-nav ul li a:hover {
+            color: #f7941d; /* Accent color on hover */
+        }
+
+        /* Hero Section */
+        .feng-shui-hero {
+            position: relative;
+            width: 100%;
+            height: 100vh; /* Full viewport height */
+            background-image: url('https://www.realsimple.com/thmb/ALRC8K7XjeyC-NyU8tOJhUxQzGU=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/RealSimple_what-feng-shui_hero_16435_preview-9dd65f28d5564e42b00a1e83494cfcee.jpg?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w1NjcyODF8MHwxfHNlYXJjaHwxfHxkZWxheSUyMGhvbWUlMjBpbnRlcmlvcnxlbnwwfHx8fDE3MDY5MzYzMTF8MA&ixlib=rb-4.0.3&q=80&w=1080'); /* Beautiful, calm interior image from Unsplash */
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: #fff;
+            padding: 20px;
+            box-sizing: border-box;
+        }
+
+        .hero-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.45); /* Slightly darker overlay for better text contrast */
+            z-index: 1;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 10;
+            max-width: 900px; /* Wider content area */
+            padding: 0 20px;
+        }
+
+        .hero-content h1 {
+            font-family: 'Playfair Display', serif; /* Elegant font for main heading */
+            font-size: 3.8rem; /* Larger, more impactful heading */
+            font-weight: 700;
+            margin-bottom: 25px;
+            text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.8); /* Stronger shadow for depth */
+            line-height: 1.2;
+        }
+
+        .hero-content p {
+            font-size: 1.7rem; /* Larger subtitle */
+            margin-bottom: 40px;
+            font-weight: 400;
+        }
+
+        .cta-button {
+            background-color: #f7941d; /* Consistent accent color */
+            color: #fff;
+            padding: 18px 50px; /* Larger button */
+            border-radius: 50px;
+            text-decoration: none;
+            font-size: 1.35rem; /* Larger text on button */
+            font-weight: 700; /* Bolder button text */
+            transition: background-color 0.3s ease, transform 0.3s ease;
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3); /* Stronger shadow for prominence */
+            display: inline-block; /* Ensures padding and shadow work correctly */
+        }
+
+        .cta-button:hover {
+            background-color: #e67e22;
+            transform: translateY(-5px); /* More pronounced hover effect */
+        }
+
+        /* Responsive Adjustments */
+        @media (max-width: 1024px) {
+            .hero-content h1 {
+                font-size: 3rem;
+            }
+            .hero-content p {
+                font-size: 1.4rem;
+            }
+            .cta-button {
+                padding: 15px 40px;
+                font-size: 1.2rem;
+            }
+            .header-nav ul {
+                gap: 30px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .feng-shui-hero {
+                height: 80vh; /* Adjust height for smaller screens */
+            }
+            .hero-content h1 {
+                font-size: 2.5rem;
+            }
+            .hero-content p {
+                font-size: 1.1rem;
+            }
+            .cta-button {
+                padding: 12px 30px;
+                font-size: 1.1rem;
+            }
+            .header-nav {
+                top: 20px;
+            }
+            .header-nav ul {
+                gap: 20px;
+                font-size: 0.9rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .hero-content h1 {
+                font-size: 2rem;
+            }
+            .hero-content p {
+                font-size: 1rem;
+            }
+            .cta-button {
+                padding: 10px 25px;
+                font-size: 1rem;
+            }
+            .header-nav {
+                display: none; /* Hide navigation on very small screens for simplicity */
+            }
+        }
+
+    </style>
+</head>
+<body>
+
+    <header class="header-nav">
+        <nav>
+            <ul>
+                <li><a href="#course-modules">Course Modules</a></li>
+                <li><a href="#testimonials">Success Stories</a></li>
+                <li><a href="#about-us">About Instructor</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="feng-shui-hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1>Unlock Your Home's True Potential</h1>
+            <p>Master Ancient Feng Shui Secrets to Attract Wealth, Health & Happiness.</p>
+            <a href="YOUR_CONTENT_LOCKER_LINK_HERE" class="cta-button">Enroll & Transform Life</a>
+        </div>
+    </div>
+
+</body>
+</html>
